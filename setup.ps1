@@ -1,0 +1,1 @@
+irm https://raw.githubusercontent.com/yourusername/win11-client-setup/main/Win11-Client-Setup.ps1 | iex
